@@ -1,0 +1,105 @@
+{
+  "clauses": [
+    {
+      "excerpt": "(n-k)^2+k^2+2[[(k+1)(n-k)\\frac{k^2-1}{k^2+k-\\sqrt{2k+2}} ]]",
+      "id": "printed-1",
+      "lean_fragment": "2 * (⌊stripRatio37327 k * (n - k : ℕ)⌋₊ + 1)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "minimal value",
+      "id": "printed-2",
+      "lean_fragment": "optimizedCost37327",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "n-2",
+      "id": "printed-3",
+      "lean_fragment": "k ≤ n - 2",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "lowest optimal",
+      "id": "printed-4",
+      "lean_fragment": "leastOptimizer37327",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "\\sqrt{2\\times k^3}/n",
+      "id": "printed-5",
+      "lean_fragment": "Real.sqrt (2 * (leastOptimizer37327 n : ℝ)^3) / n",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "seems to converge to 1",
+      "id": "printed-6",
+      "lean_fragment": "atTop (𝓝 1)",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "open-question",
+  "producer_operation": "site-publication-62d94a9a850ff3c062c008a0e64640a2eafd03af",
+  "reading": {
+    "en": {
+      "contribution": "Growth of the least minimizing polyomino parameter",
+      "credit": "Carolus states the numerical claim in an August 2011 comment. Alexander Soifer defines the strict integer rounding used in the expression. The wording of the computations and the cost formula are preserved in the quotation.",
+      "motivation": "For the printed cost, the least minimizing index is at least half the order from order nine onward. The displayed ratio therefore tends to positive infinity.",
+      "statement": "Let $k_n$ be the smallest parameter attaining $U(n)$. Does $\\sqrt{2k_n^3}/n$ tend to $1$ as $n$ tends to infinity?",
+      "title": "Growth of the least minimizing polyomino parameter"
+    },
+    "zh": {
+      "contribution": "使多格骨牌代价最小的最小参数的增长",
+      "credit": "Carolus 在 2011 年 8 月的留言中给出这一数值断言。式中的严格整数取整沿用 Alexander Soifer 的定义。 引文保留报告计算结果的措辞及印刷公式。",
+      "motivation": "对印刷公式，从九阶起最小的极小点至少是阶数的一半。因此原帖所列比值趋于正无穷。",
+      "statement": "令 $k_n$ 为达到 $U(n)$ 的最小参数。当 $n$ 趋于无穷时，$\\sqrt{2k_n^3}/n$ 是否趋于 $1$？",
+      "title": "使多格骨牌代价最小的最小参数的增长"
+    }
+  },
+  "repository": "lean4human/L4H-20261216-232551-51BA-LeastParameterForPrintedPolyominoCost",
+  "review_scope": {
+    "boundary_cases": "At order four the parameter two is the only choice. Smaller orders are outside the finite comparison and do not affect the limits.",
+    "correspondence": {
+      "conclusion": "Let $k_n$ be the smallest parameter attaining $U(n)$. Does $\\sqrt{2k_n^3}/n$ tend to $1$ as $n$ tends to infinity?",
+      "correspondence": "For the printed cost, the least minimizing index is at least half the order from order nine onward. The displayed ratio therefore tends to positive infinity.",
+      "definitions": "The finite set of candidate costs has its minimum at the natural infimum. The least minimizing parameter is the smallest admissible parameter with that value.",
+      "hypotheses": "For $n\\ge4$, minimize over integers $2\\le k\\le n-2$. Write $\\lceil\\!\\lceil x\\rceil\\!\\rceil$ for the least integer strictly greater than $x$. The minimized expression is $(n-k)^2+k^2+2\\lceil\\!\\lceil (k+1)(n-k)(k^2-1)/(k^2+k-\\sqrt{2k+2})\\rceil\\!\\rceil$. This target uses the formula exactly as printed in comment 7011. Its reported computations disagree with that formula. For the printed cost, the least minimizing index is at least half the order from order nine onward. The displayed ratio therefore tends to positive infinity.",
+      "reviewer": "site-review-AF3GIvBvdaLmNA1fra6JlYs4FttQD3CI3SFbOmVdTrg",
+      "scope": "Comment 7011 fixes the printed cost and integer range. The confirmed discrepancy concerns those exact quantities.",
+      "source_statement": "Let $k_n$ be the smallest parameter attaining $U(n)$. Does $\\sqrt{2k_n^3}/n$ tend to $1$ as $n$ tends to infinity?"
+    },
+    "dependencies": "Natural floor plus one is the strict integer ceiling of the nonnegative argument. Soifer defines this strict rounding convention.",
+    "domains": "Integer orders at least four, integer parameters in the reported range, and real arithmetic inside the brackets.",
+    "nonvacuity": "Parameter two is admissible for each order at least four, so both the minimum cost and least minimizing parameter exist.",
+    "preparer": "site-publication-62d94a9a850ff3c062c008a0e64640a2eafd03af",
+    "reviewer": "site-review-AF3GIvBvdaLmNA1fra6JlYs4FttQD3CI3SFbOmVdTrg",
+    "source_sha256": "0c46d3ee6e3d35e39627488381669294c3edc1a2c11e1be92d202df5628b0fb1",
+    "target_digest": "5158295bd0cf77572e59d2d1bf1dfcc8a2636e540c27673c5b4585717794ad25"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Carolus"
+    ],
+    "locator": "Open Problem Garden, node 37327, comment 7011, August 1, 2011, least minimizer",
+    "path": "README.md",
+    "prior_credit": "Carolus states the numerical claim in an August 2011 comment. Alexander Soifer defines the strict integer rounding used in the expression. The wording of the computations and the cost formula are preserved in the quotation.",
+    "revision": "62d94a9a850ff3c062c008a0e64640a2eafd03af",
+    "sha256": "0c46d3ee6e3d35e39627488381669294c3edc1a2c11e1be92d202df5628b0fb1"
+  },
+  "source_digest": "0c46d3ee6e3d35e39627488381669294c3edc1a2c11e1be92d202df5628b0fb1",
+  "sources": {
+    "README.md": {
+      "sha256": "0c46d3ee6e3d35e39627488381669294c3edc1a2c11e1be92d202df5628b0fb1"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib\n\nopen Filter Topology\n\nnoncomputable def stripRatio37327 (k : ℕ) : ℝ :=\n  ((k : ℝ) + 1) * ((k : ℝ)^2 - 1) / ((k : ℝ)^2 + k - Real.sqrt (2 * (k : ℝ) + 2))\n\nnoncomputable def printedCost37327 (n k : ℕ) : ℕ :=\n  (n - k)^2 + k^2 + 2 * (⌊stripRatio37327 k * (n - k : ℕ)⌋₊ + 1)\n\nnoncomputable def optimizedCost37327 (n : ℕ) : ℕ :=\n  sInf {u : ℕ | ∃ k : ℕ, 2 ≤ k ∧ k ≤ n - 2 ∧ printedCost37327 n k = u}\n\nnoncomputable def leastOptimizer37327 (n : ℕ) : ℕ :=\n  sInf {k : ℕ | 2 ≤ k ∧ k ≤ n - 2 ∧ printedCost37327 n k = optimizedCost37327 n}\n\ndef wishpool_target_prop : Prop :=\n  Tendsto (fun n : ℕ => Real.sqrt (2 * (leastOptimizer37327 n : ℝ)^3) / n) atTop (𝓝 1)\n",
+    "state": "preparing",
+    "target_digest": "5158295bd0cf77572e59d2d1bf1dfcc8a2636e540c27673c5b4585717794ad25"
+  },
+  "target_id": "proposition"
+}

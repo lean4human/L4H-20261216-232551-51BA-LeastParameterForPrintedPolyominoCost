@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-232551-51BA-LeastParameterForPrintedPolyominoCost",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "5158295bd0cf77572e59d2d1bf1dfcc8a2636e540c27673c5b4585717794ad25",
+      "source": {
+        "revision": "62d94a9a850ff3c062c008a0e64640a2eafd03af",
+        "path": "README.md",
+        "sha256": "0c46d3ee6e3d35e39627488381669294c3edc1a2c11e1be92d202df5628b0fb1",
+        "authors": [
+          "Carolus"
+        ],
+        "locator": "Open Problem Garden, node 37327, comment 7011, August 1, 2011, least minimizer",
+        "prior_credit": "Carolus states the numerical claim in an August 2011 comment. Alexander Soifer defines the strict integer rounding used in the expression. The wording of the computations and the cost formula are preserved in the quotation."
+      },
+      "reading": {
+        "en": {
+          "statement": "Let $k_n$ be the smallest parameter attaining $U(n)$. Does $\\sqrt{2k_n^3}/n$ tend to $1$ as $n$ tends to infinity?",
+          "title": "Growth of the least minimizing polyomino parameter",
+          "value": "Tests the formula as printed and documents its discrepancy with the reported computations."
+        },
+        "zh": {
+          "statement": "令 $k_n$ 为达到 $U(n)$ 的最小参数。当 $n$ 趋于无穷时，$\\sqrt{2k_n^3}/n$ 是否趋于 $1$？",
+          "title": "使多格骨牌代价最小的最小参数的增长",
+          "value": "核验印刷公式并记录它与原帖计算结果的差异。"
+        }
+      }
+    }
+  }
 }

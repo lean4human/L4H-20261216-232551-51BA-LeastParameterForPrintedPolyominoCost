@@ -1,0 +1,85 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Values before order four have no effect on the limit at infinity.",
+      "clause": "printed-1",
+      "conclusion": "The least minimizer is used even in ties. Its proposed limit is preserved despite the endpoint competitor forcing a different scale.",
+      "definitions": "Floor plus one on the positive real strip term implements the strict rounding even at integers.",
+      "dependencies": "Subtracting the parameter from the strip ratio gives a numerator equal to the parameter times the radical minus the parameter minus one, which is positive for parameters at least two.",
+      "hypotheses": "The parameter runs from two to the order minus two. The strip denominator is strictly positive throughout.",
+      "nonvacuity": "Parameter two is available at every order from four onward. A finite nonempty set of costs has a least member.",
+      "quantifiers": "The least minimizing integer is selected for each order before the limit is taken.",
+      "scope_and_credit": "The August comment reports the conjectured behavior. The cited adjudication refutes it for the printed formula, whose rounding follows Soifer.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Values before order four have no effect on the limit at infinity.",
+      "clause": "printed-2",
+      "conclusion": "The least minimizer is used even in ties. Its proposed limit is preserved despite the endpoint competitor forcing a different scale.",
+      "definitions": "The natural infimum of the finite nonempty image is its minimum.",
+      "dependencies": "Subtracting the parameter from the strip ratio gives a numerator equal to the parameter times the radical minus the parameter minus one, which is positive for parameters at least two.",
+      "hypotheses": "The parameter runs from two to the order minus two. The strip denominator is strictly positive throughout.",
+      "nonvacuity": "Parameter two is available at every order from four onward. A finite nonempty set of costs has a least member.",
+      "quantifiers": "The least minimizing integer is selected for each order before the limit is taken.",
+      "scope_and_credit": "The August comment reports the conjectured behavior. The cited adjudication refutes it for the printed formula, whose rounding follows Soifer.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Values before order four have no effect on the limit at infinity.",
+      "clause": "printed-3",
+      "conclusion": "The least minimizer is used even in ties. Its proposed limit is preserved despite the endpoint competitor forcing a different scale.",
+      "definitions": "Both bounds on the integer parameter are inclusive.",
+      "dependencies": "Subtracting the parameter from the strip ratio gives a numerator equal to the parameter times the radical minus the parameter minus one, which is positive for parameters at least two.",
+      "hypotheses": "The parameter runs from two to the order minus two. The strip denominator is strictly positive throughout.",
+      "nonvacuity": "Parameter two is available at every order from four onward. A finite nonempty set of costs has a least member.",
+      "quantifiers": "The least minimizing integer is selected for each order before the limit is taken.",
+      "scope_and_credit": "The August comment reports the conjectured behavior. The cited adjudication refutes it for the printed formula, whose rounding follows Soifer.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Values before order four have no effect on the limit at infinity.",
+      "clause": "printed-4",
+      "conclusion": "The least minimizer is used even in ties. Its proposed limit is preserved despite the endpoint competitor forcing a different scale.",
+      "definitions": "The second infimum ranges only over parameters attaining the first minimum.",
+      "dependencies": "Subtracting the parameter from the strip ratio gives a numerator equal to the parameter times the radical minus the parameter minus one, which is positive for parameters at least two.",
+      "hypotheses": "The parameter runs from two to the order minus two. The strip denominator is strictly positive throughout.",
+      "nonvacuity": "Parameter two is available at every order from four onward. A finite nonempty set of costs has a least member.",
+      "quantifiers": "The least minimizing integer is selected for each order before the limit is taken.",
+      "scope_and_credit": "The August comment reports the conjectured behavior. The cited adjudication refutes it for the printed formula, whose rounding follows Soifer.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Values before order four have no effect on the limit at infinity.",
+      "clause": "printed-5",
+      "conclusion": "The least minimizer is used even in ties. Its proposed limit is preserved despite the endpoint competitor forcing a different scale.",
+      "definitions": "The radical encloses twice the cube of the selected parameter.",
+      "dependencies": "Subtracting the parameter from the strip ratio gives a numerator equal to the parameter times the radical minus the parameter minus one, which is positive for parameters at least two.",
+      "hypotheses": "The parameter runs from two to the order minus two. The strip denominator is strictly positive throughout.",
+      "nonvacuity": "Parameter two is available at every order from four onward. A finite nonempty set of costs has a least member.",
+      "quantifiers": "The least minimizing integer is selected for each order before the limit is taken.",
+      "scope_and_credit": "The August comment reports the conjectured behavior. The cited adjudication refutes it for the printed formula, whose rounding follows Soifer.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Values before order four have no effect on the limit at infinity.",
+      "clause": "printed-6",
+      "conclusion": "The least minimizer is used even in ties. Its proposed limit is preserved despite the endpoint competitor forcing a different scale.",
+      "definitions": "The claimed limiting value is one as the order tends to infinity.",
+      "dependencies": "Subtracting the parameter from the strip ratio gives a numerator equal to the parameter times the radical minus the parameter minus one, which is positive for parameters at least two.",
+      "hypotheses": "The parameter runs from two to the order minus two. The strip denominator is strictly positive throughout.",
+      "nonvacuity": "Parameter two is available at every order from four onward. A finite nonempty set of costs has a least member.",
+      "quantifiers": "The least minimizing integer is selected for each order before the limit is taken.",
+      "scope_and_credit": "The August comment reports the conjectured behavior. The cited adjudication refutes it for the printed formula, whose rounding follows Soifer.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "a89f29d1c29911bed4a1afa7c757cfa3b1a72e18e5d39a3218141f9fc92410d6",
+  "repository": "lean4human/L4H-20261216-232551-51BA-LeastParameterForPrintedPolyominoCost",
+  "reviewer_operation": "site-review-AF3GIvBvdaLmNA1fra6JlYs4FttQD3CI3SFbOmVdTrg",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The least minimizing integer is selected for each order before the limit is taken. The least minimizer is used even in ties. Its proposed limit is preserved despite the endpoint competitor forcing a different scale.",
+  "source_digest": "0c46d3ee6e3d35e39627488381669294c3edc1a2c11e1be92d202df5628b0fb1",
+  "target_id": "proposition"
+}
